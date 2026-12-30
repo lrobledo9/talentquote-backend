@@ -8,6 +8,6 @@ const routers = express.Router();
 
 routers.use('/img',auth, ImagenRoutes);
 routers.use('/stripe', StripeRoutes);
-routers.use('/customer',auth, CustomerRoutes);
+routers.use('/customer', CustomerRoutes);
 
 export default routers;
